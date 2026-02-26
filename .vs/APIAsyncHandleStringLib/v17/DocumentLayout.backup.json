@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\TaskQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|solutionrelative:TaskQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|solutionrelative:async_lib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{441D8C0F-7D13-46E4-9B45-F0BD1BDE60B7}|APIAsyncHandleStringLib.vcxproj|solutionrelative:async_lib.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskQueue.h",
+              "DocumentMoniker": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\TaskQueue.h",
+              "RelativeDocumentMoniker": "TaskQueue.h",
+              "ToolTip": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\TaskQueue.h",
+              "RelativeToolTip": "TaskQueue.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T03:17:39.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "async_lib.cpp",
+              "DocumentMoniker": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.cpp",
+              "RelativeDocumentMoniker": "async_lib.cpp",
+              "ToolTip": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.cpp",
+              "RelativeToolTip": "async_lib.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-25T09:13:28.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "async_lib.h",
+              "DocumentMoniker": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.h",
+              "RelativeDocumentMoniker": "async_lib.h",
+              "ToolTip": "E:\\project\\C\u002B\u002B\\APIAsyncHandleStringLib\\async_lib.h",
+              "RelativeToolTip": "async_lib.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-25T09:12:53.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

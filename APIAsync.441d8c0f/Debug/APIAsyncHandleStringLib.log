@@ -1,0 +1,21 @@
+﻿  async_lib.cpp
+E:\project\C++\APIAsyncHandleStringLib\async_lib.cpp(6,6): warning C4273: Init: несовместимое связывание dll
+      E:\project\C++\APIAsyncHandleStringLib\async_lib.h(19,14):
+      см. предыдущее определение "Init"
+  
+E:\project\C++\APIAsyncHandleStringLib\async_lib.cpp(10,10): warning C4273: SubmitTask: несовместимое связывание dll
+      E:\project\C++\APIAsyncHandleStringLib\async_lib.h(20,18):
+      см. предыдущее определение "SubmitTask"
+  
+E:\project\C++\APIAsyncHandleStringLib\async_lib.cpp(14,6): warning C4273: GetResult: несовместимое связывание dll
+      E:\project\C++\APIAsyncHandleStringLib\async_lib.h(21,14):
+      см. предыдущее определение "GetResult"
+  
+E:\project\C++\APIAsyncHandleStringLib\async_lib.cpp(18,6): warning C4273: Shutdown: несовместимое связывание dll
+      E:\project\C++\APIAsyncHandleStringLib\async_lib.h(22,14):
+      см. предыдущее определение "Shutdown"
+  
+     Создается библиотека E:\project\C++\APIAsyncHandleStringLib\Debug\APIAsyncHandleStringLib.lib и объект E:\project\C++\APIAsyncHandleStringLib\Debug\APIAsyncHandleStringLib.exp
+  APIAsyncHandleStringLib.vcxproj -> E:\project\C++\APIAsyncHandleStringLib\Debug\APIAsyncHandleStringLib.dll
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
